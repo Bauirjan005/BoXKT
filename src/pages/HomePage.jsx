@@ -4,6 +4,7 @@ import Categories from '../components/Categories';
 import FeaturedProducts from '../components/FeaturedProducts';
 import About from '../components/About';
 import Features from '../components/Features';
+import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 import { motion } from 'framer-motion';
 
@@ -95,6 +96,14 @@ const HomePage = () => {
         viewport={{ once: true }}
       >
         <Features />
+      </motion.div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+      >
+        <Testimonials />
       </motion.div>
 
       <motion.div

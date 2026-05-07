@@ -1,5 +1,5 @@
 import React from 'react';
-import { Send, MapPin, Phone, Mail, Clock, Camera, Share2, Video } from 'lucide-react';
+import { Send, MapPin, Phone, Mail, Clock, Camera, Video, Share2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { contactInfo } from '../data';
 import { Link } from 'react-router-dom';
@@ -25,14 +25,14 @@ const Footer = () => {
   ];
 
   return (
-    <footer id="footer" className="bg-secondary pt-24 pb-12 text-white font-sans overflow-hidden relative">
+    <footer id="footer" className="bg-secondary pt-24 pb-12 text-white font-sans overflow-hidden relative border-t border-white/5">
       {/* Decorative Gradient */}
       <div className="absolute bottom-0 right-0 w-[50%] h-[50%] bg-primary/10 rounded-full blur-[120px] -z-0"></div>
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
-          {/* Brand Info */}
-          <div className="space-y-8">
+          {/* Brand Info & Socials */}
+          <div className="space-y-10">
             <Link to="/" className="inline-block">
               <div className="bg-white p-4 rounded-[2rem] shadow-xl">
                 <img src="/images/logo.png" alt="BIOCLEANING" className="h-10 w-auto object-contain" />
@@ -43,12 +43,33 @@ const Footer = () => {
                 ? 'Экологичные средства для дома, созданные природой для вашей чистоты и безопасности. Бережем ваш дом и планету.'
                 : 'Сіздің тазалығыңыз бен қауіпсіздігіңіз үшін табиғат жасаған экологиялық таза үй өнімдері. Үйіңізді және планетаңызды қорғаймыз.'}
             </p>
-            <div className="flex items-center gap-4">
-              {[Camera, Share2, Video, Send].map((Icon, i) => (
-                <a key={i} href="#" className="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300">
-                  <Icon size={20} />
-                </a>
-              ))}
+            <div className="space-y-4">
+               <a 
+                 href={contactInfo.instagram} 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 className="flex items-center gap-4 group bg-white/5 p-3 rounded-2xl hover:bg-primary transition-all duration-500"
+               >
+                  <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white group-hover:text-primary transition-all">
+                     <Camera size={18} />
+                  </div>
+                  <span className="text-[10px] font-black uppercase tracking-widest">
+                     {lang === 'RU' ? 'Наш Instagram' : 'Біздің Instagram'}
+                  </span>
+               </a>
+               <a 
+                 href={contactInfo.tiktok} 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 className="flex items-center gap-4 group bg-white/5 p-3 rounded-2xl hover:bg-secondary transition-all duration-500 border border-transparent hover:border-white/10"
+               >
+                  <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white group-hover:text-secondary transition-all">
+                     <Video size={18} />
+                  </div>
+                  <span className="text-[10px] font-black uppercase tracking-widest">
+                     {lang === 'RU' ? 'Наш TikTok' : 'Біздің TikTok'}
+                  </span>
+               </a>
             </div>
           </div>
 

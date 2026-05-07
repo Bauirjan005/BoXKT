@@ -11,8 +11,8 @@ const Hero = () => {
     <section className="relative min-h-[95vh] flex items-center pt-24 lg:pt-32 pb-20 overflow-hidden bg-white">
       {/* Dynamic Background Elements */}
       <div className="absolute top-0 right-0 w-[70%] h-full bg-gradient-to-l from-primary/5 via-blue-50/30 to-transparent -z-10 hidden lg:block"></div>
-      <div className="absolute top-[10%] right-[5%] w-[40%] h-[60%] bg-primary/5 rounded-full blur-[150px] -z-10 animate-pulse-slow"></div>
-      <div className="absolute bottom-[10%] left-[5%] w-[30%] h-[40%] bg-blue-400/5 rounded-full blur-[120px] -z-10"></div>
+      <div className="absolute top-[10%] right-[5%] w-[40%] h-[60%] hero-glow bg-primary/20 rounded-full blur-[150px] -z-10 animate-pulse-slow"></div>
+      <div className="absolute bottom-[10%] left-[5%] w-[30%] h-[40%] hero-glow bg-blue-400/20 rounded-full blur-[120px] -z-10"></div>
       
       {/* Floating Bubbles Decoration */}
       <div className="absolute top-[20%] right-[40%] w-8 h-8 bg-white/40 border border-white/60 rounded-full blur-[2px] animate-float delay-75 hidden lg:block"></div>
@@ -38,7 +38,7 @@ const Hero = () => {
             >
               <h1 className="text-5xl lg:text-8xl font-black text-secondary leading-[0.95] tracking-tighter">
                 {t('hero.title')} <br />
-                <span className="text-primary italic relative">
+                <span className="text-gradient italic relative">
                   {t('hero.titleColor')}
                   <div className="absolute -bottom-3 left-0 w-full h-3 bg-primary/10 rounded-full -rotate-1"></div>
                 </span>

@@ -1,6 +1,7 @@
 import React from 'react';
-import { Leaf, ShieldCheck, Droplet, Zap, CheckCircle2, Globe, Heart, Sparkles } from 'lucide-react';
+import { Leaf, ShieldCheck, Droplet, Zap, CheckCircle2, Globe, Heart, Sparkles, Camera, Video } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { contactInfo } from '../data';
 import { motion } from 'framer-motion';
 
 const About = () => {
@@ -30,7 +31,7 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-24 lg:py-32 bg-white overflow-hidden">
+    <section id="about" className="py-24 lg:py-32 bg-white overflow-hidden scroll-mt-20">
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
           
@@ -50,7 +51,6 @@ const About = () => {
                <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent"></div>
             </div>
             
-            {/* Floating Accents */}
             <div className="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full blur-[80px] -z-10 animate-pulse"></div>
             <div className="absolute -bottom-10 -left-10 w-60 h-60 bg-blue-400/5 rounded-full blur-[100px] -z-10"></div>
           </motion.div>
@@ -70,7 +70,7 @@ const About = () => {
               
               <h2 className="text-4xl lg:text-6xl font-black text-secondary uppercase tracking-tighter leading-[0.95]">
                 {t('about.title')} <br />
-                <span className="text-primary italic">{t('about.titleColor')}</span>
+                <span className="text-gradient italic">{t('about.titleColor')}</span>
               </h2>
               
               <p className="text-gray-500 text-lg lg:text-xl leading-relaxed font-medium">
@@ -99,16 +99,31 @@ const About = () => {
               ))}
             </div>
 
+            {/* Social Buttons in About Section */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="pt-8"
+              className="pt-8 flex flex-wrap gap-4"
             >
-              <button className="btn-primary py-6 px-12 text-sm font-black uppercase tracking-widest shadow-xl shadow-primary/20 flex items-center gap-3 group">
-                {t('about.btn')}
-                <CheckCircle2 size={20} className="group-hover:scale-110 transition-transform" />
-              </button>
+              <a 
+                href={contactInfo.instagram} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 bg-secondary text-white py-4 px-8 rounded-2xl text-[11px] font-black uppercase tracking-widest hover:bg-primary transition-all duration-300 hover:scale-[1.05]"
+              >
+                <Camera size={18} />
+                {lang === 'RU' ? 'Наш Instagram' : 'Біздің Instagram'}
+              </a>
+              <a 
+                href={contactInfo.tiktok} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 border-2 border-secondary text-secondary py-4 px-8 rounded-2xl text-[11px] font-black uppercase tracking-widest hover:border-primary hover:text-primary transition-all duration-300 hover:scale-[1.05]"
+              >
+                <Video size={18} />
+                {lang === 'RU' ? 'Наш TikTok' : 'Біздің TikTok'}
+              </a>
             </motion.div>
           </div>
 

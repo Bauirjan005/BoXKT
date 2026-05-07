@@ -22,6 +22,12 @@ const Catalog = () => {
     const params = new URLSearchParams(location.search);
     const q = params.get('q');
     if (q) setSearchQuery(q);
+
+    const pid = params.get('productId');
+    if (pid) {
+      const product = products.find(p => p.id === parseInt(pid));
+      if (product) setSelectedProduct(product);
+    }
   }, [location.search]);
 
   const categories = [

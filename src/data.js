@@ -134,9 +134,11 @@ export const testimonials = [
 
 export const contactInfo = {
   phone: "+7 747 989 6324",
-  email: "info@biocleaning.kz",
+  email: "biocleaning@biocleaning.kz",
   address: "г. Актау, 24 мкр, здание Есенов Университет",
-  hours: "Пн-Пт: 09:00 – 18:00"
+  hours: "Пн-Пт: 09:00 – 18:00",
+  tiktok: "https://www.tiktok.com/@bio_cleaning_",
+  instagram: "https://www.instagram.com/bio_cleaning.kz?igsh=dzExbGE1cGdwcmti&utm_source=qr"
 };
 
 export const categories = [
