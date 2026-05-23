@@ -154,7 +154,7 @@ const Header = () => {
 
         <div className="container mx-auto px-4 py-4 lg:py-6 flex items-center justify-between">
           <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex flex-col items-center group">
-            <img src="/images/logo.png" alt="QAZYNA" className="h-10 lg:h-12 w-auto object-contain group-hover:scale-105 transition-transform" />
+            <span className="text-3xl lg:text-4xl font-black text-secondary uppercase tracking-[0.1em] italic group-hover:scale-105 group-hover:text-primary transition-all duration-300">QAZYNA</span>
             <span className="text-[7px] font-black text-gray-300 uppercase tracking-[0.4em] mt-1 group-hover:text-primary transition-colors">QAZYNA</span>
           </Link>
 
@@ -198,7 +198,7 @@ const Header = () => {
         {isMenuOpen && (
           <motion.div initial={{ x: '-100%' }} animate={{ x: 0 }} exit={{ x: '-100%' }} className="fixed inset-0 z-[200] bg-white flex flex-col p-8 space-y-8 lg:hidden">
             <div className="flex justify-between items-center">
-               <img src="/images/logo.png" alt="Logo" className="h-8 w-auto" />
+               <span className="text-2xl font-black text-secondary uppercase tracking-[0.1em] italic">QAZYNA</span>
                <button onClick={() => setIsMenuOpen(false)}><X size={32} /></button>
             </div>
             <nav className="flex flex-col gap-6">

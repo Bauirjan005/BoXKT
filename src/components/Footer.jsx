@@ -66,7 +66,7 @@ const Footer = () => {
           <div className="space-y-10">
             <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="inline-block group">
               <div className="bg-white p-4 rounded-[2rem] shadow-xl group-hover:scale-105 transition-transform">
-                <img src="/images/logo.png" alt="QAZYNA" className="h-10 w-auto object-contain" />
+                <span className="text-3xl font-black text-secondary uppercase tracking-[0.1em] italic">QAZYNA</span>
               </div>
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed max-w-[300px]">

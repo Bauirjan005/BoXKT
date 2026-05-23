@@ -1,70 +1,70 @@
 export const products = [
   {
     id: 1,
-    name: "ХАН ОРДА PREMIUM BOX",
-    nameKz: "ХАН ОРДА PREMIUM BOX",
+    name: "Хан Орда Premium Box",
+    nameKz: "Хан Орда Premium Box",
     volume: "Premium",
     price: 65000,
     category: "Премиум",
-    image: "/images/изображение.png",
+    image: "/images/image.png",
     description: "Хандық дәуірдің салтанаты мен айбынын бейнелейтін эксклюзивті премиум жиынтық.",
     features: ["Эксклюзив", "Жоғары сапа"],
     tag: "ХИТ"
   },
   {
     id: 2,
-    name: "БАБАЛАР АМАНАТЫ / НАМЫС BOX",
-    nameKz: "БАБАЛАР АМАНАТЫ / НАМЫС BOX",
-    volume: "Exclusive",
+    name: "Сақ Мұрасы / Алтын Адам Box",
+    nameKz: "Сақ Мұрасы / Алтын Адам Box",
+    volume: "Lux",
     price: 60000,
+    category: "Премиум",
+    image: "/images/image_copy_3.png",
+    description: "Сақ сарбаздарының ерлігі мен Алтын Адамның терең тарихын арқау еткен люкс бокс.",
+    features: ["Люкс", "Тарих"]
+  },
+  {
+    id: 3,
+    name: "Бабалар Аманаты / Намыс Box",
+    nameKz: "Бабалар Аманаты / Намыс Box",
+    volume: "Exclusive",
+    price: 55000,
     category: "Ұлттық мұра",
-    image: "/images/WhatsApp Image 2026-05-23 at 21.21.53.jpeg",
+    image: "/images/image_copy.png",
     description: "Алаш зиялыларының рухы мен ұлттық намысты дәріптейтін бірегей сыйлық жиынтығы.",
     features: ["Бірегей", "Сыйлық"],
     tag: "НОВИНКА"
   },
   {
-    id: 3,
-    name: "ЖІБЕК ЖОЛЫ / САЯХАТ BOX",
-    nameKz: "ЖІБЕК ЖОЛЫ / САЯХАТ BOX",
+    id: 4,
+    name: "Жібек Жолы / Саяхат Box",
+    nameKz: "Жібек Жолы / Саяхат Box",
     volume: "Travel",
-    price: 55000,
+    price: 45000,
     category: "Саяхат",
-    image: "/images/WhatsApp Image 2026-05-23 at 21.21.54.jpeg",
+    image: "/images/image_copy_2.png",
     description: "Ұлы Жібек жолының керуен мәдениеті мен саяхат рухын сипаттайтын стильді жиынтық.",
     features: ["Стильді", "Керуен"]
   },
   {
-    id: 4,
-    name: "САҚ МҰРАСЫ / АЛТЫН АДАМ BOX",
-    nameKz: "САҚ МҰРАСЫ / АЛТЫН АДАМ BOX",
-    volume: "Lux",
-    price: 45000,
-    category: "Премиум",
-    image: "/images/WhatsApp Image 2026-05-23 at 21.21.53(1).jpeg",
-    description: "Сақ сарбаздарының ерлігі мен Алтын Адамның терең тарихын арқау еткен люкс бокс.",
-    features: ["Люкс", "Тарих"]
-  },
-  {
     id: 5,
-    name: "АЛАШ ТАҒЫЛЫМЫ / ҰЛТТЫҚ ПАРАСАТ BOX",
-    nameKz: "АЛАШ ТАҒЫЛЫМЫ / ҰЛТТЫҚ ПАРАСАТ BOX",
+    name: "Алаш Тағылымы / Ұлттық Парасат Box",
+    nameKz: "Алаш Тағылымы / Ұлттық Парасат Box",
     volume: "Classic",
     price: 35000,
     category: "Ұлттық мұра",
-    image: "/images/изображение_10.jpg",
+    image: "/images/image_copy_4.png",
     description: "Ұлттық парасат пен зиялылық белгісі, табиғи ағаштан жасалған эксклюзивті жиынтық.",
     features: ["Табиғи ағаш", "Зиялылық"],
     tag: "ХИТ"
   },
   {
     id: 6,
-    name: "АЛАШЫҢ АСЫЛ МҰРАСЫ / ЖАНҒА ЖЫЛУ BOX",
-    nameKz: "АЛАШЫҢ АСЫЛ МҰРАСЫ / ЖАНҒА ЖЫЛУ BOX",
+    name: "Алашың Асыл Мұрасы / Жанға Жылу Box",
+    nameKz: "Алашың Асыл Мұрасы / Жанға Жылу Box",
     volume: "Classic",
     price: 25000,
     category: "Сыйлық",
-    image: "/images/изображение_11.jpg",
+    image: "/images/image_copy_5.png",
     description: "Жанға жылу сыйлайтын, терең тарих пен заманауи стиль тоғысқан сыйлық боксы.",
     features: ["Заманауи", "Тарих"]
   }
@@ -104,13 +104,13 @@ export const contactInfo = {
   email: "sales@qazyna.kz",
   address: "г. Актау, 32 мкр, здание Есенов Университет",
   hours: "Пн-Пт: 09:00 – 18:00",
-  tiktok: "https://www.tiktok.com/@qazyna",
-  instagram: "https://www.instagram.com/qazyna"
+  tiktok: "https://www.tiktok.com/@qazyna.shop?_r=1&_t=ZS-96bn8wG4ZxV",
+  instagram: "https://www.instagram.com/qazyna_brend_?igsh=MWsyaTM5anA3MzFqcA=="
 };
 
 export const categories = [
   { title: "ПРЕМИУМ БОКСЫ", titleKz: "ПРЕМИУМ БОКСТАР", subtitle: "Хан Орда, Сақ Мұрасы", image: "/images/image.png", color: "bg-blue-50" },
-  { title: "ҰЛТТЫҚ МҰРА", titleKz: "ҰЛТТЫҚ МҰРА", subtitle: "Бабалар Аманаты, Алаш Тағылымы", image: "/images/image copy.png", color: "bg-pink-50" },
-  { title: "САЯХАТ", titleKz: "САЯХАТ", subtitle: "Жібек Жолы", image: "/images/image copy 2.png", color: "bg-blue-50" },
-  { title: "СЫЙЛЫҚТАР", titleKz: "СЫЙЛЫҚТАР", subtitle: "Алашың Асыл Мұрасы", image: "/images/image copy 5.png", color: "bg-pink-50" }
+  { title: "ҰЛТТЫҚ МҰРА", titleKz: "ҰЛТТЫҚ МҰРА", subtitle: "Бабалар Аманаты, Алаш Тағылымы", image: "/images/image_copy.png", color: "bg-pink-50" },
+  { title: "САЯХАТ", titleKz: "САЯХАТ", subtitle: "Жібек Жолы", image: "/images/image_copy_2.png", color: "bg-blue-50" },
+  { title: "СЫЙЛЫҚТАР", titleKz: "СЫЙЛЫҚТАР", subtitle: "Алашың Асыл Мұрасы", image: "/images/image_copy_5.png", color: "bg-pink-50" }
 ];

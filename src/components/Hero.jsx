@@ -114,8 +114,8 @@ const Hero = () => {
               {/* Composition Image */}
               <div className="relative group">
                 <img 
-                  src="/images/image copy 6.png" 
-                  alt="QAZYNA" 
+                  src="/images/image_copy_6.png" 
+                  alt="Qazyna Premium Gift" 
                   className="w-full h-auto drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] object-contain p-4 lg:p-0 group-hover:scale-105 transition-transform duration-700 ease-in-out relative z-10 rounded-[3rem]"
                 />
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-r from-primary/10 via-blue-400/5 to-primary/10 rounded-full blur-[120px] -z-10 animate-pulse-slow"></div>

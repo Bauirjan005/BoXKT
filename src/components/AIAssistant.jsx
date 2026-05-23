@@ -67,11 +67,11 @@ const AIAssistant = () => {
 
               Products:
               1. Хан Орда Premium Box (ID 1, /images/image.png)
-              2. Бабалар Аманаты / Намыс Box (ID 2, /images/image copy.png)
-              3. Жібек Жолы / Саяхат Box (ID 3, /images/image copy 2.png)
-              4. Сақ Мұрасы / Алтын Адам Box (ID 4, /images/image copy 3.png)
-              5. Алаш Тағылымы / Ұлттық Парасат Box (ID 5, /images/image copy 4.png)
-              6. Алашың Асыл Мұрасы / Жанға Жылу Box (ID 6, /images/image copy 5.png)
+              2. Бабалар Аманаты / Намыс Box (ID 2, /images/image_copy.png)
+              3. Жібек Жолы / Саяхат Box (ID 3, /images/image_copy_2.png)
+              4. Сақ Мұрасы / Алтын Адам Box (ID 4, /images/image_copy_3.png)
+              5. Алаш Тағылымы / Ұлттық Парасат Box (ID 5, /images/image_copy_4.png)
+              6. Алашың Асыл Мұрасы / Жанға Жылу Box (ID 6, /images/image_copy_5.png)
               
               Rules:
               - Short, helpful advice (max 3 sentences).

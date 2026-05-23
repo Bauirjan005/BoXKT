@@ -7,28 +7,7 @@ import { motion } from 'framer-motion';
 const About = () => {
   const { lang, t } = useLanguage();
 
-  const features = [
-    {
-      icon: <Award size={24} />,
-      title: t('features.item1.title'),
-      desc: t('features.item1.text')
-    },
-    {
-      icon: <Gem size={24} />,
-      title: t('features.item2.title'),
-      desc: t('features.item2.text')
-    },
-    {
-      icon: <Gift size={24} />,
-      title: t('features.item3.title'),
-      desc: t('features.item3.text')
-    },
-    {
-      icon: <ShieldCheck size={24} />,
-      title: t('features.item4.title'),
-      desc: t('features.item4.text')
-    }
-  ];
+
 
   return (
     <section id="about" className="py-24 lg:py-32 bg-white overflow-hidden scroll-mt-20">
@@ -44,8 +23,8 @@ const About = () => {
           >
             <div className="relative z-10 rounded-[4rem] overflow-hidden group">
                <img 
-                 src="/images/image copy 7.png" 
-                 alt="QAZYNA Box" 
+                 src="/images/image_copy_7.png" 
+                 alt="Ұлттық мұра" 
                  className="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-1000 ease-out drop-shadow-2xl" 
                />
                <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent"></div>
@@ -78,26 +57,18 @@ const About = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-              {features.map((item, idx) => (
-                <motion.div 
-                  key={idx}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: idx * 0.1 }}
-                  className="flex items-start gap-5 group"
-                >
-                  <div className="w-14 h-14 bg-gray-50 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-500 shadow-sm border border-gray-100 group-hover:border-primary shrink-0">
-                    {item.icon}
-                  </div>
-                  <div className="space-y-1 pt-1">
-                    <h4 className="text-[11px] font-black text-secondary uppercase tracking-widest">{item.title}</h4>
-                    <p className="text-xs text-gray-400 font-bold leading-relaxed">{item.desc}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-gray-50/50 p-8 rounded-3xl border border-gray-100"
+            >
+              <p className="text-gray-600 text-lg leading-relaxed font-medium">
+                {lang === 'RU' 
+                  ? "Каждое изделие Qazyna — это дань уважения богатой культуре и истории кочевников. Мы объединяем древние традиции с современной эстетикой, чтобы вы могли дарить не просто вещи, а глубокий смысл, национальный колорит, статус и память, передающуюся из поколения в поколение." 
+                  : "Әрбір Qazyna бұйымы — көшпенділердің бай мәдениеті мен тарихына деген үлкен құрмет. Біз ежелгі дәстүрлерді заманауи эстетикамен ұштастырамыз, сіз жай ғана зат емес, терең мағына, ұлттық нақыш, мәртебе және ұрпақтан ұрпаққа берілетін естелік сыйлай алуыңыз үшін."}
+              </p>
+            </motion.div>
 
             {/* Social Buttons in About Section */}
             <motion.div

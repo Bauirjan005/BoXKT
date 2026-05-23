@@ -41,7 +41,7 @@ const AuthPage = () => {
           
           <div className="relative z-10 space-y-12">
             <div className="bg-white/10 backdrop-blur-md p-4 rounded-3xl inline-block border border-white/10">
-               <img src="/images/logo.png" alt="Logo" className="h-10 w-auto brightness-0 invert" />
+               <span className="text-3xl font-black text-secondary uppercase tracking-[0.1em] italic">QAZYNA</span>
             </div>
             
             <div className="space-y-6">
@@ -57,7 +57,8 @@ const AuthPage = () => {
             <div className="space-y-8 pt-4">
               {[
                 { icon: <Award />, text: lang === 'RU' ? "100% Отандық өнім" : "100% Отандық өнім" },
-                { icon: <Gem />, text: lang === 'RU' ? "Ерекше дизайн" : "Ерекше дизайн" },
+                { icon: <ShieldCheck />, text: lang === 'RU' ? "Эксклюзивный дизайн" : "Эксклюзивті дизайн" },
+                { icon: <Sparkles />, text: lang === 'RU' ? "Премиум качество" : "Премиум сапа" }
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-5 text-base font-black uppercase tracking-tight">
                   <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-primary shadow-xl border border-white/5">

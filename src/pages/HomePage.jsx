@@ -7,8 +7,10 @@ import Features from '../components/Features';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 import { motion } from 'framer-motion';
+import { useLanguage } from '../context/LanguageContext';
 
 const HomePage = () => {
+  const { lang } = useLanguage();
   return (
     <main className="overflow-x-hidden">
       <Hero />
@@ -53,9 +55,9 @@ const HomePage = () => {
               </p>
               <div className="flex flex-wrap gap-10 pt-4">
                 {[
-                  { val: '100%', label: 'Отандық өнім' },
-                  { val: '0%', label: 'Қайталану' },
-                  { val: '150+', label: 'Тауарлар' },
+                  { val: '100%', label: lang === 'RU' ? 'Отандық өнім' : 'Отандық өнім' },
+                  { val: '150+', label: lang === 'RU' ? 'Товаров' : 'Тауарлар' },
+                  { val: 'VIP', label: lang === 'RU' ? 'Качество' : 'Сапа' },
                 ].map((stat, i) => (
                   <div key={i} className="space-y-2">
                     <div className="text-4xl font-black text-white">{stat.val}</div>
@@ -73,7 +75,7 @@ const HomePage = () => {
             >
               <div className="absolute inset-0 bg-primary/20 rounded-full blur-[100px] -z-10 animate-pulse"></div>
               <img 
-                src="/images/image copy 7.png" 
+                src="/images/image_copy_7.png" 
                 alt="QAZYNA Box" 
                 className="w-full h-auto drop-shadow-2xl animate-float rounded-full object-cover aspect-square"
               />
