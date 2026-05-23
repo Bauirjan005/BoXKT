@@ -12,7 +12,7 @@ const Catalog = () => {
   const location = useLocation();
   
   const [activeCategory, setActiveCategory] = useState('Все товары');
-  const [priceRange, setPriceRange] = useState([0, 10000]);
+  const [priceRange, setPriceRange] = useState([0, 100000]);
   const [viewMode, setViewMode] = useState('grid');
   const [quantities, setQuantities] = useState({});
   const [selectedProduct, setSelectedProduct] = useState(null);
@@ -32,10 +32,10 @@ const Catalog = () => {
 
   const categories = [
     { ru: 'Все товары', kz: 'Барлық тауарлар' },
-    { ru: 'Стиральные порошки', kz: 'Кір жуғыш ұнтақтар' },
-    { ru: 'Чистящие порошки', kz: 'Тазартқыш ұнтақтар' },
-    { ru: 'Жидкие средства', kz: 'Сұйық өнімдер' },
-    { ru: 'Салфетки', kz: 'Майлықтар' }
+    { ru: 'Премиум', kz: 'Премиум' },
+    { ru: 'Ұлттық мұра', kz: 'Ұлттық мұра' },
+    { ru: 'Саяхат', kz: 'Саяхат' },
+    { ru: 'Сыйлық', kz: 'Сыйлық' }
   ];
 
   const updateQuantity = (id, delta) => {
@@ -120,7 +120,7 @@ const Catalog = () => {
                 </div>
                 <input 
                   type="range" 
-                  min="0" max="10000" step="100"
+                  min="0" max="100000" step="1000"
                   className="w-full h-2 bg-gray-100 rounded-lg appearance-none cursor-pointer accent-primary"
                   value={priceRange[1]}
                   onChange={(e) => setPriceRange([0, parseInt(e.target.value)])}
@@ -129,7 +129,7 @@ const Catalog = () => {
             </div>
 
             <button 
-              onClick={() => { setActiveCategory('Все товары'); setPriceRange([0, 10000]); setSearchQuery(''); }} 
+              onClick={() => { setActiveCategory('Все товары'); setPriceRange([0, 100000]); setSearchQuery(''); }} 
               className="w-full py-4 text-[10px] font-black uppercase tracking-widest text-gray-400 border-2 border-gray-100 rounded-2xl hover:border-primary hover:text-primary transition-all flex items-center justify-center gap-2"
             >
               <X size={14} />

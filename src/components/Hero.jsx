@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ShoppingCart, Leaf, ShieldCheck, Zap, Star, CheckCircle } from 'lucide-react';
+import { ArrowRight, ShoppingCart, Award, ShieldCheck, Zap, Star, CheckCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { motion } from 'framer-motion';
@@ -28,7 +28,7 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               className="inline-flex items-center gap-3 px-5 py-2.5 bg-primary/10 text-primary rounded-full shadow-sm border border-primary/5"
             >
-              <Leaf size={16} className="animate-spin-slow" />
+              <Award size={16} className="animate-spin-slow" />
               <span className="text-[11px] font-black uppercase tracking-[0.25em]">{t('hero.badge')}</span>
             </motion.div>
             
@@ -79,9 +79,9 @@ const Hero = () => {
               className="grid grid-cols-2 sm:grid-cols-3 gap-8 pt-12 border-t border-gray-50"
             >
               {[
-                { icon: <ShieldCheck className="text-primary" />, label: lang === 'RU' ? "Гипоаллергенно" : "Гипоаллергенді" },
-                { icon: <Zap className="text-primary" />, label: lang === 'RU' ? "Биоразлагаемо" : "Биоыдырайтын" },
-                { icon: <Star className="text-primary" />, label: lang === 'RU' ? "Быстрая доставка" : "Жылдам жеткізу" },
+                { icon: <ShieldCheck className="text-primary" />, label: lang === 'RU' ? "ЖОҒАРЫ САПА КЕПІЛДІГІ" : "ЖОҒАРЫ САПА КЕПІЛДІГІ" },
+                { icon: <Zap className="text-primary" />, label: lang === 'RU' ? "ЕРЕКШЕ ДИЗАЙН" : "ЕРЕКШЕ ДИЗАЙН" },
+                { icon: <Star className="text-primary" />, label: lang === 'RU' ? "ЖЫЛДАМ ЖЕТКІЗУ" : "ЖЫЛДАМ ЖЕТКІЗУ" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-4 group cursor-default">
                   <div className="w-10 h-10 bg-gray-50 rounded-2xl flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all duration-500 shadow-sm">
@@ -106,17 +106,17 @@ const Hero = () => {
               >
                 <div className="w-full h-full bg-primary/5 rounded-[2.5rem] flex flex-col items-center justify-center text-primary relative overflow-hidden">
                   <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary/10 to-transparent"></div>
-                  <span className="text-4xl font-black relative z-10 tracking-tighter">99%</span>
-                  <span className="text-[10px] font-black uppercase tracking-widest relative z-10 leading-tight">Эко-состав</span>
+                  <span className="text-4xl font-black relative z-10 tracking-tighter">100%</span>
+                  <span className="text-[10px] font-black uppercase tracking-widest relative z-10 leading-tight">Отандық өнім</span>
                 </div>
               </motion.div>
 
               {/* Composition Image */}
               <div className="relative group">
                 <img 
-                  src="/images/hero_composition.png" 
-                  alt="BIOCLEANING Composition" 
-                  className="w-full h-auto drop-shadow-[0_40px_80px_rgba(229,37,84,0.2)] group-hover:scale-105 transition-transform duration-1000 ease-in-out relative z-10"
+                  src="/images/image copy 6.png" 
+                  alt="QAZYNA" 
+                  className="w-full h-auto drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] object-contain p-4 lg:p-0 group-hover:scale-105 transition-transform duration-700 ease-in-out relative z-10 rounded-[3rem]"
                 />
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-r from-primary/10 via-blue-400/5 to-primary/10 rounded-full blur-[120px] -z-10 animate-pulse-slow"></div>
               </div>
@@ -127,8 +127,8 @@ const Hero = () => {
                     <CheckCircle size={24} />
                  </div>
                  <div className="flex flex-col">
-                    <span className="text-xs font-black text-secondary uppercase tracking-tight">{lang === 'RU' ? 'БЕЗ ХИМИИ' : 'ХИМИЯСЫЗ'}</span>
-                    <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">{lang === 'RU' ? '100% Натурально' : '100% Табиғи'}</span>
+                    <span className="text-xs font-black text-secondary uppercase tracking-tight">{lang === 'RU' ? 'САПА КЕПІЛДІГІ' : 'САПА КЕПІЛДІГІ'}</span>
+                    <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">{lang === 'RU' ? '100% Отандық өнім' : '100% Отандық өнім'}</span>
                  </div>
               </div>
             </motion.div>

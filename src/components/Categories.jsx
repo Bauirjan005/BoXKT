@@ -21,11 +21,11 @@ const Categories = () => {
           >
             <div className="w-12 h-[2px] bg-primary/20"></div>
             <h2 className="text-4xl lg:text-5xl font-black text-secondary uppercase tracking-tighter">
-              {lang === 'RU' ? 'НАША' : 'БІЗДІҢ'} <span className="text-primary italic">{lang === 'RU' ? 'ПРОДУКЦИЯ' : 'ӨНІМДЕРІМІЗ'}</span>
+              {lang === 'RU' ? 'ТАРИХИ' : 'ТАРИХИ'} <span className="text-primary italic">{lang === 'RU' ? 'ТАРТУЛАР' : 'ТАРТУЛАР'}</span>
             </h2>
             <div className="w-12 h-[2px] bg-primary/20"></div>
           </motion.div>
-          <p className="text-gray-400 text-lg font-medium">Эффективность натуральных компонентов для идеальной чистоты</p>
+          <p className="text-gray-400 text-lg font-medium">Өткен күннің рухын тірілтетін эксклюзивті сыйлық бокстары</p>
         </div>
 
         {/* Categories Grid */}
@@ -78,9 +78,9 @@ const Categories = () => {
         {/* Bottom Feature Bar from screenshot */}
         <div className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-gray-50">
            {[
-             { label: "БЫСТРАЯ ДОСТАВКА", sub: "По всему Казахстану" },
-             { label: "КАЧЕСТВО ГАРАНТИРУЕМ", sub: "Сертифицированная продукция" },
-             { label: "ПОДДЕРЖКА 24/7", sub: "Мы всегда на связи" },
+             { label: "ЖЫЛДАМ ЖЕТКІЗУ", sub: "Қазақстан бойынша" },
+             { label: "САПА КЕПІЛДІГІ", sub: "Жоғары сапалы өнімдер" },
+             { label: "ҚОЛДАУ 24/7", sub: "Біз әрқашан байланыстамыз" },
            ].map((item, i) => (
              <div key={i} className="flex items-center gap-5 justify-center md:justify-start">
                 <div className="w-14 h-14 bg-gray-50 rounded-2xl flex items-center justify-center text-primary shadow-sm">

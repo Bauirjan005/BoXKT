@@ -1,5 +1,5 @@
 import React from 'react';
-import { Leaf, ShieldCheck, RefreshCw, Sparkles, Heart, Zap, Globe, Droplet } from 'lucide-react';
+import { ShieldCheck, Sparkles, Heart, Star, Gift, Award, Gem } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { motion } from 'framer-motion';
 
@@ -8,28 +8,28 @@ const Features = () => {
   
   const items = [
     {
-      icon: <Leaf size={32} />,
+      icon: <Award size={32} />,
       title: t('features.item1.title'),
       text: t('features.item1.text'),
-      color: "from-green-500/20 to-emerald-500/0"
+      color: "from-amber-500/20 to-yellow-500/0"
     },
     {
-      icon: <Heart size={32} />,
+      icon: <Gem size={32} />,
       title: t('features.item2.title'),
       text: t('features.item2.text'),
       color: "from-primary/20 to-rose-500/0"
     },
     {
-      icon: <RefreshCw size={32} />,
+      icon: <Gift size={32} />,
       title: t('features.item3.title'),
       text: t('features.item3.text'),
       color: "from-blue-500/20 to-sky-500/0"
     },
     {
-      icon: <Droplet size={32} />,
+      icon: <ShieldCheck size={32} />,
       title: t('features.item4.title'),
       text: t('features.item4.text'),
-      color: "from-cyan-500/20 to-blue-500/0"
+      color: "from-emerald-500/20 to-green-500/0"
     }
   ];
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
-import { Mail, Lock, User, ArrowRight, ShieldCheck, Leaf } from 'lucide-react';
+import { Mail, Lock, User, ArrowRight, Award, Gem } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -47,19 +47,17 @@ const AuthPage = () => {
             <div className="space-y-6">
               <h1 className="text-4xl lg:text-6xl font-black leading-none uppercase tracking-tighter">
                 {lang === 'RU' ? 'Добро пожаловать в' : 'Қош келдіңіз'} <br />
-                <span className="text-primary italic">BIOCLEANING</span>
+                <span className="text-primary italic">QAZYNA</span>
               </h1>
               <p className="text-gray-300 text-lg leading-relaxed max-w-md font-medium">
-                {lang === 'RU' 
-                  ? 'Присоединяйтесь к сообществу людей, которые заботятся о чистоте своего дома и здоровье планеты.'
-                  : 'Үйінің тазалығы мен планетаның денсаулығына қамқорлық жасайтын адамдар қауымдастығына қосылыңыз.'}
+                Қазақ халқының бай тарихы мен мұрасын паш ететін, жоғары талғаммен жасалған сыйлықтар. Әрбір бұйым — өткен күнге деген құрмет пен ұрпақтар сабақтастығының белгісі.
               </p>
             </div>
 
             <div className="space-y-8 pt-4">
               {[
-                { icon: <Leaf />, text: lang === 'RU' ? "100% Экологичные составы" : "100% Экологиялық құрам" },
-                { icon: <ShieldCheck />, text: lang === 'RU' ? "Безопасно для детей" : "Балаларға қауіпсіз" },
+                { icon: <Award />, text: lang === 'RU' ? "100% Отандық өнім" : "100% Отандық өнім" },
+                { icon: <Gem />, text: lang === 'RU' ? "Ерекше дизайн" : "Ерекше дизайн" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-5 text-base font-black uppercase tracking-tight">
                   <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-primary shadow-xl border border-white/5">
@@ -72,7 +70,7 @@ const AuthPage = () => {
           </div>
 
           <div className="relative z-10 pt-12">
-            <p className="text-[10px] text-white/30 font-black uppercase tracking-[0.3em]">© 2024 BIOCLEANING • Eco Vision</p>
+            <p className="text-[10px] text-white/30 font-black uppercase tracking-[0.3em]">© 2024 QAZYNA • Ұлттық мұра</p>
           </div>
         </div>
 

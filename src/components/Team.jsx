@@ -7,10 +7,10 @@ const Team = () => {
     <section id="team" className="py-24 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl lg:text-4xl font-black text-secondary uppercase tracking-tight">
-            Біздің команда / Наша команда
+          <h2 className="text-3xl lg:text-4xl font-black text-secondary uppercase tracking-tighter">
+            {lang === 'RU' ? 'Наша Команда' : 'Біздің команда'}
           </h2>
-          <p className="text-gray-500 font-medium">Люди, которые создают чистоту и заботятся о вас.</p>
+          <p className="text-gray-500 font-medium">Қазақ мұрасын жаңғыртып, сіздерге сыйлайтын жандар.</p>
           <div className="w-24 h-1.5 bg-primary mx-auto rounded-full"></div>
         </div>
 

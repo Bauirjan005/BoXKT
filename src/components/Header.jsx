@@ -80,6 +80,27 @@ const Header = () => {
 
   const totalPrice = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
 
+  const handleCheckout = () => {
+    if (cart.length === 0) return;
+    
+    let message = lang === 'RU' 
+      ? "Здравствуйте! Я хочу оформить заказ:\n\n" 
+      : "Сәлеметсіз бе! Мен тапсырыс бергім келеді:\n\n";
+      
+    cart.forEach(item => {
+      const name = lang === 'RU' ? item.name : item.nameKz;
+      message += `- ${name} (${item.quantity} шт/дана) - ${(item.price * item.quantity).toLocaleString()} ₸\n`;
+    });
+    
+    message += `\nИтого/Барлығы: ${totalPrice.toLocaleString()} ₸`;
+    
+    const whatsappUrl = `https://wa.me/77021957429?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank');
+    
+    setIsCartOpen(false);
+    clearCart();
+  };
+
   return (
     <>
       <header className={`w-full sticky top-0 z-[100] transition-all duration-500 ${scrolled ? 'glass-header' : 'bg-white border-b border-gray-100'}`}>
@@ -132,9 +153,9 @@ const Header = () => {
         </div>
 
         <div className="container mx-auto px-4 py-4 lg:py-6 flex items-center justify-between">
-          <Link to="/" className="flex flex-col items-center group">
-            <img src="/images/logo.png" alt="BIOCLEANING" className="h-10 lg:h-12 w-auto object-contain" />
-            <span className="text-[7px] font-black text-gray-300 uppercase tracking-[0.4em] mt-1">Биоклининг</span>
+          <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex flex-col items-center group">
+            <img src="/images/logo.png" alt="QAZYNA" className="h-10 lg:h-12 w-auto object-contain group-hover:scale-105 transition-transform" />
+            <span className="text-[7px] font-black text-gray-300 uppercase tracking-[0.4em] mt-1 group-hover:text-primary transition-colors">QAZYNA</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-8 xl:gap-10">
@@ -232,7 +253,9 @@ const Header = () => {
                     <span className="font-black text-gray-400 text-xs uppercase tracking-widest">{t('cart.total')}</span>
                     <span className="text-3xl font-black">{totalPrice.toLocaleString()} ₸</span>
                   </div>
-                  <button onClick={() => { setIsCartOpen(false); setIsCheckoutSuccess(true); clearCart(); }} className="w-full btn-primary py-6 text-sm font-black uppercase tracking-widest shadow-xl shadow-primary/20">{t('cart.checkout')}</button>
+                  <button onClick={handleCheckout} className="w-full btn-primary py-6 text-sm font-black uppercase tracking-widest shadow-xl shadow-primary/20 hover:opacity-90 hover:scale-[1.02] transition-all">
+                    {t('cart.checkout')}
+                  </button>
                 </div>
               )}
             </motion.div>

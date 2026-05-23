@@ -8,18 +8,18 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#E52554', // Raspberry
-          hover: '#C21E46',
-          light: '#FCE7EB',
+          DEFAULT: '#C5A059', // Premium Gold
+          hover: '#A68446',
+          light: '#FBF8F1',
         },
         secondary: {
-          DEFAULT: '#1E293B', // Dark slate
-          light: '#64748B',
+          DEFAULT: '#111827', // Rich Black/Slate
+          light: '#4B5563',
         },
         eco: {
-          blue: '#E0F2FE',
-          pink: '#FCE7EB',
-          green: '#DCFCE7',
+          blue: '#F3F4F6',
+          pink: '#FBF8F1',
+          green: '#FEF3C7',
         }
       },
       borderRadius: {

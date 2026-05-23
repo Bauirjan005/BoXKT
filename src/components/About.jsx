@@ -1,5 +1,5 @@
 import React from 'react';
-import { Leaf, ShieldCheck, Droplet, Zap, CheckCircle2, Globe, Heart, Sparkles, Camera, Video } from 'lucide-react';
+import { Award, ShieldCheck, Gem, Gift, Heart, Sparkles, Camera, Video } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { contactInfo } from '../data';
 import { motion } from 'framer-motion';
@@ -9,22 +9,22 @@ const About = () => {
 
   const features = [
     {
-      icon: <Leaf size={24} />,
+      icon: <Award size={24} />,
       title: t('features.item1.title'),
       desc: t('features.item1.text')
     },
     {
-      icon: <Heart size={24} />,
+      icon: <Gem size={24} />,
       title: t('features.item2.title'),
       desc: t('features.item2.text')
     },
     {
-      icon: <Zap size={24} />,
+      icon: <Gift size={24} />,
       title: t('features.item3.title'),
       desc: t('features.item3.text')
     },
     {
-      icon: <Droplet size={24} />,
+      icon: <ShieldCheck size={24} />,
       title: t('features.item4.title'),
       desc: t('features.item4.text')
     }
@@ -44,8 +44,8 @@ const About = () => {
           >
             <div className="relative z-10 rounded-[4rem] overflow-hidden group">
                <img 
-                 src="/images/about_globe.png" 
-                 alt="Eco Globe" 
+                 src="/images/image copy 7.png" 
+                 alt="QAZYNA Box" 
                  className="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-1000 ease-out drop-shadow-2xl" 
                />
                <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent"></div>

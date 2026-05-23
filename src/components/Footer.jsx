@@ -2,10 +2,42 @@ import React from 'react';
 import { Send, MapPin, Phone, Mail, Clock, Camera, Video, Share2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { contactInfo } from '../data';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 
 const Footer = () => {
   const { lang, t } = useLanguage();
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const handleScroll = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const offset = 100;
+      const elementPosition = element.getBoundingClientRect().top + window.pageYOffset;
+      const offsetPosition = elementPosition - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
+  };
+
+  const scrollToSection = (e, href) => {
+    if (href.startsWith('/#')) {
+      e.preventDefault();
+      const id = href.substring(2);
+      
+      if (location.pathname === '/') {
+        handleScroll(id);
+      } else {
+        navigate('/');
+        setTimeout(() => {
+          handleScroll(id);
+        }, 600);
+      }
+    }
+  };
 
   const menuItems = [
     { name: t('nav.home'), href: '/' },
@@ -17,11 +49,10 @@ const Footer = () => {
   ];
 
   const categories = [
-    { name: lang === 'RU' ? 'Стиральные порошки' : 'Кір жуғыш ұнтақтар' },
-    { name: lang === 'RU' ? 'Чистящие порошки' : 'Тазартқыш ұнтақтар' },
-    { name: lang === 'RU' ? 'Жидкие средства' : 'Сұйық өнімдер' },
-    { name: lang === 'RU' ? 'Для посуды' : 'Ыдыс-аяққа арналған' },
-    { name: lang === 'RU' ? 'Салфетки' : 'Майлықтар' },
+    { name: lang === 'RU' ? 'Премиум' : 'Премиум' },
+    { name: lang === 'RU' ? 'Ұлттық мұра' : 'Ұлттық мұра' },
+    { name: lang === 'RU' ? 'Саяхат' : 'Саяхат' },
+    { name: lang === 'RU' ? 'Сыйлық' : 'Сыйлық' },
   ];
 
   return (
@@ -33,15 +64,15 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           {/* Brand Info & Socials */}
           <div className="space-y-10">
-            <Link to="/" className="inline-block">
-              <div className="bg-white p-4 rounded-[2rem] shadow-xl">
-                <img src="/images/logo.png" alt="BIOCLEANING" className="h-10 w-auto object-contain" />
+            <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="inline-block group">
+              <div className="bg-white p-4 rounded-[2rem] shadow-xl group-hover:scale-105 transition-transform">
+                <img src="/images/logo.png" alt="QAZYNA" className="h-10 w-auto object-contain" />
               </div>
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed max-w-[300px]">
               {lang === 'RU' 
-                ? 'Экологичные средства для дома, созданные природой для вашей чистоты и безопасности. Бережем ваш дом и планету.'
-                : 'Сіздің тазалығыңыз бен қауіпсіздігіңіз үшін табиғат жасаған экологиялық таза үй өнімдері. Үйіңізді және планетаңызды қорғаймыз.'}
+                ? 'ҰЛТТЫҚ ҚҰНДЫЛЫҚТАР'
+                : 'ҰЛТТЫҚ ҚҰНДЫЛЫҚТАР'}
             </p>
             <div className="space-y-4">
                <a 
@@ -79,7 +110,7 @@ const Footer = () => {
             <ul className="space-y-4 text-sm text-gray-400">
               {menuItems.map(item => (
                 <li key={item.name}>
-                  <Link to={item.href} className="hover:text-white transition-colors flex items-center gap-2 group">
+                  <Link to={item.href} onClick={(e) => scrollToSection(e, item.href)} className="hover:text-white transition-colors flex items-center gap-2 group">
                     <span className="w-0 h-[1px] bg-primary group-hover:w-4 transition-all"></span>
                     {item.name}
                   </Link>
@@ -141,7 +172,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-8">
           <p className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-500">
-            © 2024 BIOCLEANING. {lang === 'RU' ? 'Все права защищены' : 'Барлық құқықтар қорғалған'}.
+            © 2024 Uly Dala Digital. {lang === 'RU' ? 'Все права защищены' : 'Барлық құқықтар қорғалған'}.
           </p>
           <div className="flex items-center gap-8">
             <div className="flex items-center gap-6">

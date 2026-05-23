@@ -26,11 +26,11 @@ const FeaturedProducts = () => {
               <span className="text-[10px] font-black uppercase tracking-[0.3em]">{lang === 'RU' ? 'Популярное' : 'Танымал'}</span>
             </motion.div>
             <h2 className="text-4xl lg:text-6xl font-black text-secondary tracking-tighter uppercase leading-none">
-              Хиты <span className="text-primary italic">{lang === 'RU' ? 'продаж' : 'өнімдер'}</span>
+              Ең танымал <span className="text-primary italic">{lang === 'RU' ? 'бокстар' : 'бокстар'}</span>
             </h2>
           </div>
           <Link to="/catalog" className="flex items-center gap-3 text-xs font-black text-secondary hover:text-primary transition-all group py-4 px-8 bg-gray-50 rounded-2xl border border-transparent hover:border-primary/20">
-            {lang === 'RU' ? 'СМОТРЕТЬ ВСЁ' : 'БАРЛЫҒЫН КӨРУ'}
+            {lang === 'RU' ? 'Барлығын көру' : 'БАРЛЫҒЫН КӨРУ'}
             <ArrowRight size={20} className="group-hover:translate-x-2 transition-transform" />
           </Link>
         </div>

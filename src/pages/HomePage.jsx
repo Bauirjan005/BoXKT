@@ -45,16 +45,16 @@ const HomePage = () => {
               className="space-y-8"
             >
               <h2 className="text-4xl lg:text-6xl font-black text-white uppercase tracking-tighter leading-none">
-                Бережем ваш дом <br />
-                <span className="text-primary italic">и планету</span>
+                ҰЛТТЫҚ <br />
+                <span className="text-primary italic">ҚҰНДЫЛЫҚТАР</span>
               </h2>
               <p className="text-gray-400 text-lg leading-relaxed max-w-xl">
-                Мы создаем средства, которые не просто чистят, а заботятся. В каждом флаконе — сила природы и инновационные технологии безопасности.
+                Біз жай ғана сыйлық емес, Ұлы Даланың рухы мен шежіресін тірілтетін бірегей жәдігерлер жасаймыз. Әрбір бокс — тарихқа деген құрмет пен жоғары талғамның белгісі.
               </p>
               <div className="flex flex-wrap gap-10 pt-4">
                 {[
-                  { val: '100%', label: 'Натурально' },
-                  { val: '0%', label: 'Токсинов' },
+                  { val: '100%', label: 'Отандық өнім' },
+                  { val: '0%', label: 'Қайталану' },
                   { val: '150+', label: 'Тауарлар' },
                 ].map((stat, i) => (
                   <div key={i} className="space-y-2">
@@ -73,9 +73,9 @@ const HomePage = () => {
             >
               <div className="absolute inset-0 bg-primary/20 rounded-full blur-[100px] -z-10 animate-pulse"></div>
               <img 
-                src="/images/globe.png" 
-                alt="Eco Globe" 
-                className="w-full h-auto drop-shadow-2xl animate-float"
+                src="/images/image copy 7.png" 
+                alt="QAZYNA Box" 
+                className="w-full h-auto drop-shadow-2xl animate-float rounded-full object-cover aspect-square"
               />
             </motion.div>
           </div>

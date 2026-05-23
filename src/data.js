@@ -1,111 +1,78 @@
 export const products = [
   {
     id: 1,
-    name: "Биопорошок универсальный",
-    nameKz: "Әмбебап био-ұнтақ",
-    volume: "1 кг",
-    price: 4290,
-    category: "Стиральные порошки",
-    image: "/images/powder_universal.png",
-    description: "Экологичный порошок нового поколения. Эффективно удаляет пятна при температуре от 30°C.",
-    features: ["100% биоразлагаемый", "Без фосфатов и хлора", "Гипоаллергенно"],
+    name: "ХАН ОРДА PREMIUM BOX",
+    nameKz: "ХАН ОРДА PREMIUM BOX",
+    volume: "Premium",
+    price: 65000,
+    category: "Премиум",
+    image: "/images/изображение.png",
+    description: "Хандық дәуірдің салтанаты мен айбынын бейнелейтін эксклюзивті премиум жиынтық.",
+    features: ["Эксклюзив", "Жоғары сапа"],
     tag: "ХИТ"
   },
   {
     id: 2,
-    name: "Биоклининг для посуды",
-    nameKz: "Ыдыс жууға арналған гель",
-    volume: "500 мл",
-    price: 2190,
-    category: "Жидкие средства",
-    image: "/images/dish_gel.png",
-    description: "Концентрированный гель с экстрактом алоэ. Полностью смывается водой.",
-    features: ["Растительный состав", "Забота о коже рук"],
+    name: "БАБАЛАР АМАНАТЫ / НАМЫС BOX",
+    nameKz: "БАБАЛАР АМАНАТЫ / НАМЫС BOX",
+    volume: "Exclusive",
+    price: 60000,
+    category: "Ұлттық мұра",
+    image: "/images/WhatsApp Image 2026-05-23 at 21.21.53.jpeg",
+    description: "Алаш зиялыларының рухы мен ұлттық намысты дәріптейтін бірегей сыйлық жиынтығы.",
+    features: ["Бірегей", "Сыйлық"],
     tag: "НОВИНКА"
   },
   {
     id: 3,
-    name: "Чистящий порошок универсальный",
-    nameKz: "Әмбебап тазартқыш ұнтақ",
-    volume: "500 г",
-    price: 2490,
-    category: "Чистящие порошки",
-    image: "/images/powder.png",
-    description: "Мягкое абразивное средство для любых поверхностей.",
-    features: ["Натуральный мел", "Не царапает эмаль"]
+    name: "ЖІБЕК ЖОЛЫ / САЯХАТ BOX",
+    nameKz: "ЖІБЕК ЖОЛЫ / САЯХАТ BOX",
+    volume: "Travel",
+    price: 55000,
+    category: "Саяхат",
+    image: "/images/WhatsApp Image 2026-05-23 at 21.21.54.jpeg",
+    description: "Ұлы Жібек жолының керуен мәдениеті мен саяхат рухын сипаттайтын стильді жиынтық.",
+    features: ["Стильді", "Керуен"]
   },
   {
     id: 4,
-    name: "Биопорошок для белого и цветного белья",
-    nameKz: "Ақ және түрлі-түсті киімдерге арналған ұнтақ",
-    volume: "1 кг",
-    price: 4490,
-    category: "Стиральные порошки",
-    image: "/images/powder_pink.png",
-    description: "Сохраняет яркость красок и белизну ткани.",
-    features: ["Защита цвета", "Предотвращает накивь"]
+    name: "САҚ МҰРАСЫ / АЛТЫН АДАМ BOX",
+    nameKz: "САҚ МҰРАСЫ / АЛТЫН АДАМ BOX",
+    volume: "Lux",
+    price: 45000,
+    category: "Премиум",
+    image: "/images/WhatsApp Image 2026-05-23 at 21.21.53(1).jpeg",
+    description: "Сақ сарбаздарының ерлігі мен Алтын Адамның терең тарихын арқау еткен люкс бокс.",
+    features: ["Люкс", "Тарих"]
   },
   {
     id: 5,
-    name: "Биопорошок для детского белья",
-    nameKz: "Балалар киіміне арналған ұнтақ",
-    volume: "1 кг",
-    price: 4690,
-    category: "Стиральные порошки",
-    image: "/images/powder_yellow.png",
-    description: "Разработан специально для стирки вещей новорожденных 0+.",
-    features: ["Проверено дерматологами", "Без отдушек"],
+    name: "АЛАШ ТАҒЫЛЫМЫ / ҰЛТТЫҚ ПАРАСАТ BOX",
+    nameKz: "АЛАШ ТАҒЫЛЫМЫ / ҰЛТТЫҚ ПАРАСАТ BOX",
+    volume: "Classic",
+    price: 35000,
+    category: "Ұлттық мұра",
+    image: "/images/изображение_10.jpg",
+    description: "Ұлттық парасат пен зиялылық белгісі, табиғи ағаштан жасалған эксклюзивті жиынтық.",
+    features: ["Табиғи ағаш", "Зиялылық"],
     tag: "ХИТ"
   },
   {
     id: 6,
-    name: "Жидкое средство для стирки",
-    nameKz: "Кір жууға арналған сұйық құрал",
-    volume: "1 л",
-    price: 2890,
-    category: "Жидкие средства",
-    image: "/images/liquid.png",
-    description: "Универсальный гель для всех типов тканей.",
-    features: ["Легко выполаскивается", "Защита волокон"]
-  },
-  {
-    id: 7,
-    name: "Универсальное чистящее средство",
-    nameKz: "Әмбебап тазартқыш сұйықтық",
-    volume: "750 мл",
-    price: 2390,
-    category: "Жидкие средства",
-    image: "/images/cleaning.png",
-    description: "Спрей для экспресс-уборки всего дома.",
-    features: ["Быстрый результат", "Для стекол и зеркал"]
-  },
-  {
-    id: 8,
-    name: "Средство для ванной комнаты",
-    nameKz: "Ванна бөлмесіне арналған құрал",
-    volume: "750 мл",
-    price: 2390,
-    category: "Жидкие средства",
-    image: "/images/spray_gun_for_the_window.png",
-    description: "Мощная борьба с известковым налетом.",
-    features: ["Блеск сантехники", "Органические кислоты"]
-  },
-  {
-    id: 9,
-    name: "Эко-салфетки универсальные",
-    nameKz: "Әмбебап эко-сулықтар",
-    volume: "30 шт",
-    price: 1690,
-    category: "Салфетки",
-    image: "/images/wipes.png",
-    description: "Влажные салфетки из бамбукового волокна.",
-    features: ["Натуральное волокно", "Без спирта"]
+    name: "АЛАШЫҢ АСЫЛ МҰРАСЫ / ЖАНҒА ЖЫЛУ BOX",
+    nameKz: "АЛАШЫҢ АСЫЛ МҰРАСЫ / ЖАНҒА ЖЫЛУ BOX",
+    volume: "Classic",
+    price: 25000,
+    category: "Сыйлық",
+    image: "/images/изображение_11.jpg",
+    description: "Жанға жылу сыйлайтын, терең тарих пен заманауи стиль тоғысқан сыйлық боксы.",
+    features: ["Заманауи", "Тарих"]
   }
 ];
 
 export const team = [
   { name: "Суймухамедова Ұлданай", role: "Әкімші", bio: "Управление процессами и координация работы команды." },
-  { name: "Рысбай Асылай", role: "Продюссер", bio: "Визуальная стратегия и развитие бренда BIOCLEANING." },
+  { name: "Рысбай Асылай", role: "Продюссер", bio: "Визуальная стратегия и развитие бренда QAZYNA." },
   { name: "Оразбек Аяна", role: "Кәсіпкер", bio: "Бизнес-аналитика и развитие партнерских отношений." },
   { name: "Ахметали Саида", role: "Интегратор", bio: "Внедрение инновационных технологий в производство." },
   { name: "Ахмет Қарашаш", role: "Кәсіпкер", bio: "Операционное управление и клиентский сервис." }
@@ -113,37 +80,37 @@ export const team = [
 
 export const testimonials = [
   {
-    text: "Долго искала порошок, от которого у младшего не будет сыпи. Биопорошок — просто спасение! Отстирывает отлично.",
-    author: "Айгерим",
-    role: "мама двоих детей",
+    text: "Керемет сыйлық бокстары! Ішіндегі әрбір деталь ұлттық рухпен жасалған. Ата-анама өте қатты ұнады.",
+    author: "Айгерім",
+    role: "Алматы қ.",
     stars: 5
   },
   {
-    text: "Гель для мытья посуды шикарный. Руки после него мягкие, и смывается водой моментально.",
+    text: "Сапасы өте жоғары. Сыйлыққа алған адам да дән риза болды. Дизайны ерекше көзге түседі.",
     author: "Динара",
-    role: "г. Алматы",
+    role: "Астана қ.",
     stars: 5
   },
   {
-    text: "Чистящий порошок для ванной налет убирает на ура, и при этом нет запаха удушливой химии.",
-    author: "Асель",
+    text: "Тез жеткізді, қораптың ішіндегі сыйлықтар нағыз тарихи мұра. Баршаңызға кеңес беремін!",
+    author: "Әсел",
     role: "Клиент",
     stars: 5
   }
 ];
 
 export const contactInfo = {
-  phone: "+7 747 989 6324",
-  email: "biocleaning@biocleaning.kz",
-  address: "г. Актау, 24 мкр, здание Есенов Университет",
+  phone: "+7 702 195 7429",
+  email: "sales@qazyna.kz",
+  address: "г. Актау, 32 мкр, здание Есенов Университет",
   hours: "Пн-Пт: 09:00 – 18:00",
-  tiktok: "https://www.tiktok.com/@bio_cleaning_",
-  instagram: "https://www.instagram.com/bio_cleaning.kz?igsh=dzExbGE1cGdwcmti&utm_source=qr"
+  tiktok: "https://www.tiktok.com/@qazyna",
+  instagram: "https://www.instagram.com/qazyna"
 };
 
 export const categories = [
-  { title: "ЖИДКИЕ СРЕДСТВА", titleKz: "СҰЙЫҚ ӨНІМДЕР", subtitle: "Для посуды, стирки, уборки", image: "/images/liquid.png", color: "bg-blue-50" },
-  { title: "СТИРАЛЬНЫЕ ПОРОШКИ", titleKz: "ҰНТАҚТАР", subtitle: "Биопорошки для белого и цветного", image: "/images/powder_pink.png", color: "bg-pink-50" },
-  { title: "ЧИСТЯЩИЕ ПОРОШКИ", titleKz: "ТАЗАРТҚЫШ ҚҰРАЛДАР", subtitle: "Для кухни и ванной", image: "/images/powder.png", color: "bg-blue-50" },
-  { title: "САЛФЕТКИ", titleKz: "СУЛЫҚТАР", subtitle: "Универсальные эко-салфетки", image: "/images/wipes.png", color: "bg-pink-50" }
+  { title: "ПРЕМИУМ БОКСЫ", titleKz: "ПРЕМИУМ БОКСТАР", subtitle: "Хан Орда, Сақ Мұрасы", image: "/images/image.png", color: "bg-blue-50" },
+  { title: "ҰЛТТЫҚ МҰРА", titleKz: "ҰЛТТЫҚ МҰРА", subtitle: "Бабалар Аманаты, Алаш Тағылымы", image: "/images/image copy.png", color: "bg-pink-50" },
+  { title: "САЯХАТ", titleKz: "САЯХАТ", subtitle: "Жібек Жолы", image: "/images/image copy 2.png", color: "bg-blue-50" },
+  { title: "СЫЙЛЫҚТАР", titleKz: "СЫЙЛЫҚТАР", subtitle: "Алашың Асыл Мұрасы", image: "/images/image copy 5.png", color: "bg-pink-50" }
 ];
