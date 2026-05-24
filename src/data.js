@@ -64,7 +64,7 @@ export const products = [
     volume: "Mini",
     price: 6990,
     category: "Сыйлық",
-    image: "/images/image_copy_5.png",
+    image: "/images/image copy 55.png",
     description: "Шағын әрі мағыналы сыйлық.",
     features: ["Ықшам", "Ерекше"]
   },
@@ -75,7 +75,7 @@ export const products = [
     volume: "Classic",
     price: 11990,
     category: "Ұлттық мұра",
-    image: "/images/image_copy_2.png",
+    image: "/images/image copy21.png",
     description: "Алаш зиялыларының мұрасы. Құрамында: глобус, кружка, күнделік, қалам.",
     features: ["Глобус", "Кружка", "Күнделік", "Қалам"]
   },
@@ -86,7 +86,7 @@ export const products = [
     volume: "Student",
     price: 8490,
     category: "Білім",
-    image: "/images/image_copy_3.png",
+    image: "/images/image copy 33.png",
     description: "Білімге құштар жандарға арналған. Құрамында: термо-бөтелке, блокнот, қалам, жаңғақ қоспасы.",
     features: ["Термос", "Блокнот", "Қалам", "Жаңғақтар"]
   },
@@ -97,7 +97,7 @@ export const products = [
     volume: "VIP",
     price: 18990,
     category: "Премиум",
-    image: "/images/image_copy_4.png",
+    image: "/images/image copy 44.png",
     description: "Ерекше жандарға арналған VIP сыйлық жиынтығы.",
     features: ["Премиум", "Эксклюзив"],
     tag: "VIP"
