@@ -56,6 +56,51 @@ export const products = [
     image: "/images/image copy.png",
     description: "Ұлттық парасат пен зиялылық белгісі, табиғи ағаштан жасалған эксклюзивті жиынтық.",
     features: ["Табиғи ағаш", "Зиялылық"]
+  },
+  {
+    id: 6,
+    name: "Тарих Тамыры mini box",
+    nameKz: "Тарих Тамыры mini box",
+    volume: "Mini",
+    price: 6990,
+    category: "Сыйлық",
+    image: "/images/image_copy_5.png",
+    description: "Шағын әрі мағыналы сыйлық.",
+    features: ["Ықшам", "Ерекше"]
+  },
+  {
+    id: 7,
+    name: "Алаш Мұрасы classic box",
+    nameKz: "Алаш Мұрасы classic box",
+    volume: "Classic",
+    price: 11990,
+    category: "Ұлттық мұра",
+    image: "/images/image_copy_2.png",
+    description: "Алаш зиялыларының мұрасы. Құрамында: глобус, кружка, күнделік, қалам.",
+    features: ["Глобус", "Кружка", "Күнделік", "Қалам"]
+  },
+  {
+    id: 8,
+    name: "Білім Жолы student box",
+    nameKz: "Білім Жолы student box",
+    volume: "Student",
+    price: 8490,
+    category: "Білім",
+    image: "/images/image_copy_3.png",
+    description: "Білімге құштар жандарға арналған. Құрамында: термо-бөтелке, блокнот, қалам, жаңғақ қоспасы.",
+    features: ["Термос", "Блокнот", "Қалам", "Жаңғақтар"]
+  },
+  {
+    id: 9,
+    name: "Premium Heritage VIP box",
+    nameKz: "Premium Heritage VIP box",
+    volume: "VIP",
+    price: 18990,
+    category: "Премиум",
+    image: "/images/image_copy_4.png",
+    description: "Ерекше жандарға арналған VIP сыйлық жиынтығы.",
+    features: ["Премиум", "Эксклюзив"],
+    tag: "VIP"
   }
 ];
 
